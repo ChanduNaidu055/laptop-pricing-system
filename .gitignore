@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+server/node_modules/
+frontend/node_modules/
+
+# Database files
+*.db
+Backend/laptopConfig.db
+
+# Build files
+Frontend/build/
+.env

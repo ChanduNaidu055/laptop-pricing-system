@@ -1,0 +1,11 @@
+### Login Test
+POST http://localhost:4000/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "password123"
+}
+
+### Get Components
+GET http://localhost:4000/components
